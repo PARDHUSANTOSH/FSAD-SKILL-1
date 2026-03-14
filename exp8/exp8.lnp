@@ -1,0 +1,5 @@
+--cpu ARM7TDMI "startup.o" "exp8.o" 
+--strict --scatter "exp8.sct" 
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\exp8.map" -o exp8.axf
